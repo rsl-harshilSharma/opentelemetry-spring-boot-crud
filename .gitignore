@@ -3,3 +3,5 @@ target/
 .idea/
 .vscode/
 *.log
+opentelemetry-javaagent.jar
+.DS_Store
